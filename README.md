@@ -75,7 +75,7 @@ LabInsight AI is an AI-powered medical laboratory data analysis system designed 
 ## Installation
 
 ```bash
-git clone https://github.com/nehasurule9/LabInsight-AI.git
+git clone https://github.com/anujkunturwar2105-bit/LabInsight-AI.git
 cd LabInsight-AI
 python -m venv venv
 venv\Scripts\activate
@@ -89,7 +89,7 @@ This project is developed for academic and research purposes. Predictions should
 
 ## Author
 
-Neha Surule - B.Tech / B.E. Information Technology
+Anuj Kunturwar - B.Tech / B.E. Information Technology
 
 ## Application Screenshots
 
